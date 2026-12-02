@@ -1,6 +1,18 @@
 # Queueing and Inventory Simulation
 
-Reconstruction of the Discrete-Event Simulation group assignment, ITS, 2026. The original report includes three spreadsheet-based experiments: a single-server queue, Able-Baker call center, and refrigerator inventory policy comparison.
+A discrete-event simulation study comparing service efficiency and inventory policies using Microsoft Excel and a reproducible JavaScript model. The study follows the Pemodelan Simulasi report (ITS, 2026).
+
+## Experiments and reported results
+
+| Experiment | Key measures from the report |
+| --- | --- |
+| Single-server queue | Mean waiting time 1.38 minutes; utilization 71% |
+| Able–Baker call center | Mean caller delay 0.84 minutes; Able utilization 90%, Baker utilization 77% |
+| Inventory policy (10, 5) | Mean ending stock 2.16 units |
+| Inventory policy (20, 8) | Mean ending stock 6.44 units |
+| Inventory policy (75, 15) | Mean ending stock 20.96 units |
+
+The queue models simulate 200 customers or callers per trial. The inventory model follows a 25-day review horizon and also evaluates shortages and fill rate. The workbook distinguishes reported results from independently reproduced measurements; assumptions and distributions are documented in [`docs/method.md`](docs/method.md).
 
 ## Deliverables
 
@@ -13,6 +25,6 @@ Run `node src/simulate.mjs` to regenerate the CSVs. The spreadsheet includes a r
 
 The original Excel session data were not recovered. The report's distributions, experiment lengths and policies were used to create a new reproducible model with a seeded generator. Differences from the original reported measurements are expected.
 
-## Contributors
+## Academic attribution
 
-Original academic project: Ary Pasya Fernanda and Muhammad Hilbran Akmal Abrar. This is a reconstruction from the report, not the originally submitted workbook.
+Ary Pasya Fernanda and Muhammad Hilbran Akmal Abrar. The downloadable workbook is a reproducible implementation based on the report.
